@@ -4,4 +4,5 @@ Variables for [Model S](http://users-phys.au.dk/jcd/solar_models/cptrho.l5bi.d.1
 * Density $\rho$
 * Pressure
 * Adiabatic exponent $\gamma$
-
+* Temperature
+***
